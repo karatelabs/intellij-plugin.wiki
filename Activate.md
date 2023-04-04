@@ -2,8 +2,8 @@ In order to use premium features such as Debug, you have to log into your JetBra
 
 Note that logging into your JetBrains account is needed if you want to use the premium features in Trial Mode.
 
-To do this use the **Help --> Register** menu and you should see something like the below:
+To do this use the **Help --> Register** menu, select the Karate plugin, and you should see something like the below:
 
-<img width="810" alt="image" src="https://user-images.githubusercontent.com/915480/229751678-7333805c-35a8-4c0f-97ca-236fe584d3c6.png">
+<img width="834" alt="image" src="https://user-images.githubusercontent.com/915480/229752851-2b22a2c8-fc55-4c5b-ac5f-e7bd14741786.png">
 
 For guidance on how to use the Debug feature, refer to [this video](https://youtu.be/dhIigSSt_wg?t=91).

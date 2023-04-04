@@ -1,6 +1,6 @@
 In order to use premium features such as Debug, you have to log into your JetBrains account and Activate the plugin.
 
-Note that logging into your JetBrains account is needed if you want to use the premium features in Trial Mode.
+Note that logging into your JetBrains account is needed if you want to start a trial for the premium features.
 
 To do this use the **Help --> Register** menu, select the Karate plugin, and you should see something like the below:
 

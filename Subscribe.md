@@ -1,4 +1,4 @@
-The [Karate IntelliJ Plugin](https://plugins.jetbrains.com/plugin/19232-karate) requires a subscription to be able to use. There are two Levels, [PLUS](#plus) and [PRO](#pro). Advanced features such as code-completion, syntax validation and debug are available only in the PRO version.
+The [Karate IntelliJ Plugin](https://plugins.jetbrains.com/plugin/19232-karate) requires a subscription to be able to use. There are two Levels, *PLUS* and *PRO*. Advanced features such as code-completion, syntax validation and debug are available only in the PRO version.
 
 To Subscribe, go to Tools -> Karate License Management
 

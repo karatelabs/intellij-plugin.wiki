@@ -1,4 +1,4 @@
-The [Karate IntelliJ Plugin](https://plugins.jetbrains.com/plugin/19232-karate) requires a subscription to be able to use.
+The [Karate IntelliJ Plugin](https://plugins.jetbrains.com/plugin/19232-karate) requires a subscription to be able to run tests from the IDE.
 
 There are two Levels
 * PLUS

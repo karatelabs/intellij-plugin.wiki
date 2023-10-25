@@ -10,7 +10,7 @@ To Subscribe, go to Tools -> Karate License Management
 
 <img width="511" alt="image" src="https://github.com/karatelabs/karate-intellij-plugin/assets/915480/33d74a94-e082-4687-8441-82dc8705c1bd">
 
-* Sign-in to the Karate Labs and choose between PLUS and PRO to purchase. If you already have a valid subscription you will be taken to the next step.
+* Sign-in to the Karate Labs marketplace and choose between PLUS and PRO to purchase. If you already have a valid subscription you will be taken to the next step.
 * If your subscription is valid, you will be shown a Session ID with a button to copy it
 * After copying the Session ID, switch back to IntelliJ, paste the Session ID and click OK
 

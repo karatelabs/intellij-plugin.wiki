@@ -16,7 +16,7 @@ To Subscribe, go to Tools -> Karate License Management
 
 <img width="395" alt="image" src="https://github.com/karatelabs/karate-intellij-plugin/assets/915480/4b2e7f4a-df80-4096-a3fe-5e07071a7d16">
 
-Once you have signed-in you will be able to work offline for 30 days.
+Once signed-in, you will not be prompted again for 30 days. New subscribers will be taken through a purchase flow. You can manage your subscription at [studio.karatelabs.io](https://studio.karatelabs.io).
 
 ### Debug
 For guidance on how to use the Debug feature, refer to [this video](https://youtu.be/dhIigSSt_wg?t=91).

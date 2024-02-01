@@ -24,6 +24,7 @@ Click the `Sign In` link and you will be taken through the usual flow linked to 
 * Lightweight 3MB instead of 60MB
 * JS syntax coloring works even in IntelliJ Community Edition
 * Right-click and Run all Karate tests in folder
+* Re-designed Run Configuration UI and options
 * JS and JSON brace-matching
 
 # Coming Soon

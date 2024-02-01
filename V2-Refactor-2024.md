@@ -1,6 +1,16 @@
 # Installation
+* Download plugin (3MB ZIP file) from [here](https://github.com/karatelabs/karate-intellij-plugin/releases/tag/v2.0.0.EAP)
+* In IntelliJ, go to `Settings -> Plugins`. Click on the "gear" icon and `Install plugin from disk`.
+
+![image](https://github.com/karatelabs/karate-intellij-plugin/assets/915480/9720e41e-34db-453f-a0b3-60ec3ce69a56)
+
+You will have to activate the plugin, following instructions below. After you are done, you may need to switch back to the "stable" version of the plugin to continue your work. You can uninstall the plugin from `Settings -> Plugins` and then re-install the [Karate plugin](https://plugins.jetbrains.com/plugin/19232-karate) from the IntelliJ Marketplace.
 
 # Activation
+
+![image](https://github.com/karatelabs/karate-intellij-plugin/assets/915480/2385354a-05d7-498f-8535-9e7332e2f892)
+
+Click the `Sign In` link and you will be taken through the usual flow linked to your existing subscription details. Once you have authenticated successfully, copy the session ID from the browser and paste it into the input-box now showing in the IntelliJ settings view. Click `Apply` to complete the sign-in.
 
 # Highlights
 * Karate break-points work even within a Java debug session

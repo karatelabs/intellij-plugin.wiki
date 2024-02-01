@@ -8,6 +8,8 @@ You will have to activate the plugin, following instructions below. After you ar
 
 # Activation
 
+Now License Activation and status is unified within the IntelliJ settings UI. Go to `Settings -> Languages & Frameworks -> Karate`.
+
 ![image](https://github.com/karatelabs/karate-intellij-plugin/assets/915480/2385354a-05d7-498f-8535-9e7332e2f892)
 
 Click the `Sign In` link and you will be taken through the usual flow linked to your existing subscription details. Once you have authenticated successfully, copy the session ID from the browser and paste it into the input-box now showing in the IntelliJ settings view. Click `Apply` to complete the sign-in.

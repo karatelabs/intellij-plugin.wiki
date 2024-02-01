@@ -6,7 +6,7 @@
 
 You will have to activate the plugin, following instructions below. After you are done trying it out, you may need to switch back to the "stable" version of the plugin to continue your work. You can uninstall the plugin from `Settings -> Plugins` and then re-install the [Karate plugin](https://plugins.jetbrains.com/plugin/19232-karate) from the IntelliJ Marketplace.
 
-You can also consider installing the new plugin into IntelliJ community edition if want to keep your IntelliJ IDEA work separate.
+You can also consider installing the new plugin into IntelliJ Community Edition if want to keep your workspace in IntelliJ IDEA separate.
 
 # Activation
 

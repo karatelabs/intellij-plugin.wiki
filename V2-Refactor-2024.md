@@ -27,6 +27,12 @@ Click the `Sign In` link and you will be taken through the usual flow linked to 
 * Click to navigate to called files
 * Right-click to run only 1 row within `Examples:`
 * Code Formatting
+* Special re-formatting of JSON (convert to single-line / multi-line, simplify)
+* Paste cURL command and instantly convert to Karate snippet
+* Deep OpenAPI / Swagger support
+
+# Removed
+* Postman Import
 
 # Evaluation Tips
 * Open the most complex scripts you have

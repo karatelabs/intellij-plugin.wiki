@@ -31,6 +31,7 @@ Click the `Sign In` link and you will be taken through the usual flow linked to 
 * Code Formatting
 * Special re-formatting of JSON (convert to single-line / multi-line, simplify)
 * Paste cURL command and instantly convert to Karate snippet
+* Better auto-complete in JS contexts
 * Deep OpenAPI / Swagger support
 
 # Removed

@@ -17,6 +17,8 @@ Now License Activation and status is unified within the IntelliJ settings UI. Go
 Click the `Sign In` link and you will be taken through the usual flow linked to your existing subscription details. Once you have authenticated successfully, copy the session ID from the browser and paste it into the input-box now showing in the IntelliJ settings view. Click `Apply` to complete the sign-in.
 
 # Highlights
+* Parser re-written from the ground-up, that includes JS support
+* Faster and more responsive because plugin does not delegate to multiple "embedded languages"
 * Run and Debug from Karate `Feature`, or specific `Scenario`.
 * Karate break-points work even within a "standard" Java debug session (requires Karate 1.5.0.RC3 or greater)
 * Lightweight 3MB instead of 60MB
@@ -33,6 +35,7 @@ Click the `Sign In` link and you will be taken through the usual flow linked to 
 * Paste cURL command and instantly convert to Karate snippet
 * Better auto-complete in JS contexts
 * Deep OpenAPI / Swagger support
+* Hover over code during a debug session to see values
 
 # Removed
 * Postman Import

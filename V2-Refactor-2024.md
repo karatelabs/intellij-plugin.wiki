@@ -18,7 +18,7 @@ Click the `Sign In` link and you will be taken through the usual flow linked to 
 
 # Highlights
 * Run and Debug from Karate `Feature`, or specific `Scenario`.
-* Karate break-points work even within a Java debug session (requires Karate 1.5.0.RC3 or greater)
+* Karate break-points work even within a "standard" Java debug session (requires Karate 1.5.0.RC3 or greater)
 * Lightweight 3MB instead of 60MB
 * JS syntax coloring works even in IntelliJ Community Edition
 * Right-click and Run all Karate tests in folder
@@ -41,6 +41,6 @@ Click the `Sign In` link and you will be taken through the usual flow linked to 
 * Open the most complex scripts you have
 * Are all JavaScript syntax and keywords parsed correctly
 * Try to step-through and debug a Karate feature
-* Start a debug session from a Java entry-point (Karate `Runner` API) and see if break-points in Karate feature-files work
+* Start a debug session from a Java entry-point (e.g. JUnit test using the Karate `Runner` API) and see if break-points in Karate feature-files work
 * Code Folding
 * Are the syntax color choices okay and aligned to what you are used to

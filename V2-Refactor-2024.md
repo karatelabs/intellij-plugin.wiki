@@ -15,7 +15,8 @@ Now License Activation and status is unified within the IntelliJ settings UI. Go
 Click the `Sign In` link and you will be taken through the usual flow linked to your existing subscription details. Once you have authenticated successfully, copy the session ID from the browser and paste it into the input-box now showing in the IntelliJ settings view. Click `Apply` to complete the sign-in.
 
 # Highlights
-* Karate break-points work even within a Java debug session
+* Run and Debug from Karate `Feature`, or specific `Scenario`.
+* Karate break-points work even within a Java debug session (requires Karate 1.5.0.RC3 or greater)
 * Lightweight 3MB instead of 60MB
 * JS syntax coloring works even in IntelliJ Community Edition
 * Right-click and Run all Karate tests in folder

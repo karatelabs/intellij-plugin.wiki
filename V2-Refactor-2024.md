@@ -4,7 +4,9 @@
 
 ![image](https://github.com/karatelabs/karate-intellij-plugin/assets/915480/9720e41e-34db-453f-a0b3-60ec3ce69a56)
 
-You will have to activate the plugin, following instructions below. After you are done, you may need to switch back to the "stable" version of the plugin to continue your work. You can uninstall the plugin from `Settings -> Plugins` and then re-install the [Karate plugin](https://plugins.jetbrains.com/plugin/19232-karate) from the IntelliJ Marketplace.
+You will have to activate the plugin, following instructions below. After you are done trying it out, you may need to switch back to the "stable" version of the plugin to continue your work. You can uninstall the plugin from `Settings -> Plugins` and then re-install the [Karate plugin](https://plugins.jetbrains.com/plugin/19232-karate) from the IntelliJ Marketplace.
+
+You can also consider installing the new plugin into IntelliJ community edition if want to keep your IntelliJ IDEA work separate.
 
 # Activation
 

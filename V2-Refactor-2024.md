@@ -26,7 +26,8 @@ Click the `Sign In` link and you will be taken through the usual flow linked to 
 * Right-click and Run all Karate tests in folder
 * Re-designed Run Configuration UI and options
 * JS and JSON brace-matching
-* Code Formatting (2024-02-05)
+* (19) Code Formatting
+* (19) Compatible with versions of IntelliJ from 2021
 
 # Coming Soon
 * Variable references

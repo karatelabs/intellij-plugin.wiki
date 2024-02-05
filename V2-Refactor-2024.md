@@ -49,3 +49,4 @@ Click the `Sign In` link and you will be taken through the usual flow linked to 
 * Start a debug session from a Java entry-point (e.g. JUnit test using the Karate `Runner` API) and see if break-points in Karate feature-files work. If you need a sample project, use: [karate-todo](https://github.com/karatelabs/karate-todo/tree/karate-1.5) (karate-1.5 branch)
 * Code Folding
 * Are the syntax color choices okay and aligned to what you are used to
+* After you run a test, does clicking on the HTML report link in the console open a browser-window correctly ? This may not work on very old versions of IntelliJ

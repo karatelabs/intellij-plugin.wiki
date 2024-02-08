@@ -47,6 +47,7 @@ Click the `Sign In` link and you will be taken through the usual flow linked to 
 * Are all JavaScript syntax and keywords parsed correctly
 * Try to step-through and debug a Karate feature
 * Start a debug session from a Java entry-point (e.g. JUnit test using the Karate `Runner` API) and see if break-points in Karate feature-files work.
+  * Note: requires Karate 1.5.0.RC3 or greater
   * If you need a sample project, use: [karate-todo](https://github.com/karatelabs/karate-todo/tree/karate-1.5) (karate-1.5 branch). Set a break-point in `app/api/simple/simple.feature` and run `app/api/ApiTest.java` (JUnit test) in debug mode.
 * Code Folding
 * Are the syntax color choices okay and aligned to what you are used to

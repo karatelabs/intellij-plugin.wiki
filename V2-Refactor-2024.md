@@ -52,3 +52,4 @@ Click the `Sign In` link and you will be taken through the usual flow linked to 
 * Code Folding
 * Are the syntax color choices okay and aligned to what you are used to
 * After you run a test, does clicking on the HTML report link in the console open a browser-window correctly ? This may not work on very old versions of IntelliJ
+* Does code-formatting (`Code --> Reformat Code / File`) work correctly? Do the `Scenario` and `Examples` sections etc. "nest" correctly. What about doc-string blocks within triple-quotes.

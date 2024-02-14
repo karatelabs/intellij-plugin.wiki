@@ -36,6 +36,7 @@ Click the `Sign In` link and you will be taken through the usual flow linked to 
 * Special re-formatting of JSON (convert to single-line / multi-line, simplify)
 * Paste cURL command and instantly convert to Karate snippet
 * Better auto-complete in JS contexts (e.g. `karate.`)
+* Better auto-complete in file contexts (e.g. `read`, `karate.call()`)
 * Deep OpenAPI / Swagger support
 * Hover over code during a debug session to see values
 

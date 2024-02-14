@@ -28,14 +28,14 @@ Click the `Sign In` link and you will be taken through the usual flow linked to 
 * JS and JSON brace-matching
 * (19) Code Formatting
 * (19) Compatible with versions of IntelliJ from 2021
+* (21) Click to navigate to called files - `Java.type()` and `read()` argument
 
 # Coming Soon
 * Variable references
-* Click to navigate to called files
 * Right-click to run only 1 row within `Examples:`
 * Special re-formatting of JSON (convert to single-line / multi-line, simplify)
 * Paste cURL command and instantly convert to Karate snippet
-* Better auto-complete in JS contexts
+* Better auto-complete in JS contexts (e.g. `karate.`)
 * Deep OpenAPI / Swagger support
 * Hover over code during a debug session to see values
 

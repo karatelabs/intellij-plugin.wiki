@@ -27,6 +27,7 @@ Click the `Sign In` link and you will be taken through the usual flow linked to 
 * Re-designed Run Configuration UI and options
 * JS and JSON brace-matching
 * Option to apply a license completely offline, without needing internet access (air-gapped), which is of interest for enterprises with strict security compliance needs
+* Bring up the Karate license status at any time, which shows you how many days are left in your offline session
 * (19) Code Formatting
 * (19) Compatible with versions of IntelliJ from 2021
 * (21) Click to navigate to called files - `Java.type()` and `read()` argument

@@ -41,7 +41,7 @@ Click the `Sign In` link and you will be taken through the usual flow linked to 
 * Better auto-complete in file contexts (e.g. `read`, `karate.call()`)
 * Deep OpenAPI / Swagger support
 * Hover over code during a debug session to see values
-(Feasibility to be confirmed) Debug JavaScript within Karate features
+* (Feasibility to be confirmed) Debug JavaScript within Karate features
 
 # Removed
 * Postman Import

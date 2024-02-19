@@ -1,1 +1,1 @@
-This page is deprecated. Please refer to how to [Subscribe](https://github.com/karatelabs/karate-intellij-plugin/wiki/Subscribe).
+This page is deprecated. Please refer to [License Activation](https://github.com/karatelabs/karate-intellij-plugin#license-activation).

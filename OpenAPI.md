@@ -6,7 +6,7 @@ Refer [Detailed Documentation](https://github.com/karatelabs/intellij-plugin#ope
 
 ### Drag and Drop to create Karate test
 
-<img src="https://github.com/karatelabs/intellij-plugin/raw/main/resources/spec-to-test.gif" height="600px"/>
+<img src="https://github.com/karatelabs/intellij-plugin/raw/main/resources/spec-to-test.gif" height="550px"/>
 
 ### Customize JSON from spec schema
 
